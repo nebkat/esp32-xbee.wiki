@@ -64,6 +64,7 @@ The small color selector beside each section's toggle button will determine the 
 ### Step 6: Start Using!
 Your ESP32 XBee is now fully configured!
 
+#### Full Reset
 If you ever experience any problems and are unable to connect to the device, you can hold the BOOT button for 5 seconds and the ESP32 will be reset to its default configuration.
 
 ![BOOT button location](https://i.imgur.com/TgarcLD.png)
