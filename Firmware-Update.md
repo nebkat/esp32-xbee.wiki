@@ -36,7 +36,7 @@ Select ESP32 DownloadTool:
 ### Step 4: Load Firmware
 In the flashing tool, click on the 3 dots beside the empty input boxes and load the previously downloaded files exactly as shown below.
 
-![Flashing configuration](https://i.imgur.com/59q2pm5.png)
+![Flashing configuration](https://i.imgur.com/cmb1CDB.png)
 
 _It is important that the offsets exactly match the files:_
 * `bootloader.bin` @ `0x1000`
@@ -49,7 +49,7 @@ _All other options should be exactly as above, except for the COM port and exact
 ### Step 5: Flash Firmware
 Press the START button and wait for flashing to complete.
 
-![Flashing complete](https://i.imgur.com/N3O6FV2.jpg)
+![Flashing complete](https://i.imgur.com/22mt2jJ.png?1)
 
 ### Step 6: Restart ESP32 XBee
 If the LED has not already started flashing, press the XBee RESET button and the ESP32 will restart with the latest firmware installed.
