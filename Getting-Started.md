@@ -11,7 +11,7 @@ Open your browser and navigate to http://192.168.4.1/. You should see a page sim
 ![Config page](https://i.imgur.com/IJau4b1.png)
 
 ### Step 3: Configure WiFi
-Enable the WiFi section, press Scan to search for networks, choose your home WiFi network and enter the password.
+Enable the WiFi section, press Scan to search for networks, choose your home WiFi network (or phone hotspot) and enter the password.
 
 _The ESP32 does not have very good WiFi reception, so make sure you are relatively close to the network you are connecting to, especially when indoors, to avoid problems._
 
