@@ -21,6 +21,8 @@ Then press and release the RESET button on the XBee programming device:
 
 If the LED on the ESP32 is no longer flashing, it is now ready for firmware download.
 
+_If you are using the SimpleRTK2B, make sure you have disabled all UART2 output on the ZED-F9P as it will interfere with the flashing process._
+
 _Be careful: If you hold the BOOT button for 5 seconds without pressing the RESET button, the ESP32 will perform a [Full Reset](https://github.com/nebkat/esp32-xbee/wiki/Getting-Started#reset) and all settings will go back to their default values._
 
 Proceed to the [Windows](#windows) or [Linux](#linux) sections.
