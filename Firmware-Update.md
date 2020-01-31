@@ -38,7 +38,7 @@ Select ESP32 DownloadTool:
 ### Step 4: Load Firmware
 In the flashing tool, click on the 3 dots beside the empty input boxes and load the previously downloaded files exactly as shown below.
 
-![Flashing configuration](https://i.imgur.com/cmb1CDB.png)
+![Flashing configuration](https://i.imgur.com/ENGOry3.png)
 
 _It is important that the offsets exactly match the files:_
 * `bootloader.bin` @ `0x1000`
