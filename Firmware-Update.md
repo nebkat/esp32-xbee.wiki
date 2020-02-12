@@ -1,3 +1,7 @@
+_Disclaimer: Firmware updates bring added stability, bug fixes, and new features, and in most cases it is recommended that you update to the latest version. Unfortunately, due to the wide variety of possible configurations and relatively small user base, new problems in firmware updates can sometimes go undetected._
+
+_If the correct operation of the device is absolutely critical to you and you are perfectly happy with your current firmware version, feel free to continue using it. Otherwise, please consider updating to help provide feedback and let us continue to improve the software. It is always possible to follow the same process to flash back an older version of the firmware._
+
 This guide describes how to update the ESP32 XBee with the latest firmware for both Windows and Linux. 
 
 ### Step 1: Download Latest Firmware
