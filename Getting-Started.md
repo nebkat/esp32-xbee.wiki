@@ -41,7 +41,7 @@ To prevent others from accessing your ESP32 XBee, you may want to adjust the set
 There are three ways to do this:
 1. Change from Open security to WPA/2-PSK and enter a password (recommended).
 2. Hide the SSID by toggling the Hidden setting. _This will not prevent connections, but will hide the hotspot from WiFi scans on other devices._
-3. Disable the hotspot entirely by toggling the WiFi hotspot section. _You will not be able to access the ESP32 XBee if there is a problem with it's connection to your home WiFi network, unless you perform a [Full Reset](#reset)._
+3. Disable the hotspot entirely by toggling the WiFi hotspot section. _You will not be able to access the ESP32 XBee if there is a problem with it's connection to your home WiFi network, unless you perform a [Full Reset](#full-reset)._
 
 ![WiFi hotspot settings](https://i.imgur.com/EJlXnWu.png)
 
