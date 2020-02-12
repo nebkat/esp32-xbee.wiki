@@ -1,4 +1,4 @@
-Crashes are indicated by a fast blinking red LED after the ESP32 is restarted. If you are experiencing crashes, you can attempt to resolve them is with a [Full Reset](https://github.com/nebkat/esp32-xbee/wiki/Getting-Started#reset), and always make sure you are running the [Latest Firmware](https://github.com/nebkat/esp32-xbee/wiki/Firmware-Update) which should have previously discovered problems fixed.
+Crashes are indicated by a fast blinking red LED after the ESP32 is restarted. If you are experiencing crashes, you can attempt to resolve them is with a [Full Reset](https://github.com/nebkat/esp32-xbee/wiki/Getting-Started#full-reset), and always make sure you are running the [Latest Firmware](https://github.com/nebkat/esp32-xbee/wiki/Firmware-Update) which should have previously discovered problems fixed.
 
 If you have tried both of these steps and are still experiencing problems, you may have found a new bug in the firmware. The best way to get these fixed is to report them on the [Issues](https://github.com/nebkat/esp32-xbee/issues) page.
 
