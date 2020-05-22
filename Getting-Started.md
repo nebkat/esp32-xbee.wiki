@@ -69,4 +69,4 @@ If you ever experience any problems and are unable to connect to the device, you
 
 ![BOOT button location](https://i.imgur.com/TgarcLD.png)
 
-If this procedure does not work for any reason, another way to perform a full reset is to follow the [Firmware Update](https://github.com/nebkat/esp32-xbee/wiki/Firmware-Update) procedure, including the `wipe_config.bin` file where applicable.
+If this procedure does not work for any reason, another way to perform a full reset is to follow the [Firmware Update](https://github.com/nebkat/esp32-xbee/wiki/Firmware-Update) procedure and including the `wipe_config.bin` file as described.
