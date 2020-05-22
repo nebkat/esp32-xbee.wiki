@@ -2,7 +2,7 @@ _Disclaimer: Firmware updates bring added stability, bug fixes, and new features
 
 _If the correct operation of the device is absolutely critical to you and you are perfectly happy with your current firmware version, feel free to continue using it. Otherwise, please consider updating to help provide feedback and let us continue to improve the software. It is always possible to follow the same process to flash back an older version of the firmware._
 
-This guide describes how to update the ESP32 XBee with the latest firmware for both Windows and Linux. 
+This guide describes how to update the ESP32 XBee with the latest firmware and optionally reset the device configuration, for both Windows and Linux. 
 
 ### Step 1: Download Latest Firmware
 Go to the [latest stable firmware release](https://github.com/nebkat/esp32-xbee/releases/latest) and download:
@@ -10,6 +10,9 @@ Go to the [latest stable firmware release](https://github.com/nebkat/esp32-xbee/
 * `partition-table.bin`
 * `esp32-xbee.bin`
 * `www.bin`
+
+If you would like to reset the device configuration, also download:
+* `wipe_config.bin`
 
 ### Step 2: Connect ESP32 XBee
 Plug the ESP32 XBee into any XBee programming device, e.g. [XBee Explorer](https://www.sparkfun.com/products/11812) or [SimpleRTK2B](https://www.ardusimple.com/simplertk2b/), and then connect that device to your PC.
@@ -50,6 +53,9 @@ _It is important that the offsets exactly match the files:_
 * `esp32-xbee.bin` @ `0x10000`
 * `www.bin` @ `0x210000`
 
+_If you would like to reset the device configuration, also include:_
+* `wipe_config.bin` @ `0x0`
+
 _All other options should be exactly as above, except for the COM port and exact file paths which will be different on your PC._
 
 ### Step 5: Flash Firmware
@@ -71,9 +77,13 @@ Arch: `sudo pacman -S esptool`
 ### Step 4: Flash Firmware
 Navigate to the directory where you downloaded the firmware files to.
 
-Run the following command (or adjust for different paths):
+Run the following command (or adjust for different file paths):
 
 `esptool.py -b 460800 --after hard_reset write_flash --flash_mode dio --flash_freq 40m --flash_size 4MB 0x8000 partition-table.bin 0x1000 bootloader.bin 0x10000 esp32-xbee.bin 0x210000 www.bin`
+
+_If you would like to reset the device configuration, also include:_
+
+`0x0 wipe_config.bin`
 
 The flashing tool will run and should give an output similar to:
 
